@@ -12,3 +12,9 @@ We prove the effective irrationality measure $\mu_{\mathrm{eff}}(W_3) \le 4.9225
 - `receipts/` — Five-checker verification JSON receipts
 - `verify_w3.py`, `verify_p1_lean5_fixed.py` — Portable verification scripts (Apache-2.0)
 - `SHA256SUMS.txt` — Complete SHA-256 manifest
+
+
+## Permanent Zenodo Archive
+
+- **Zenodo Record (v1.0.0):** [https://zenodo.org/records/24637875](https://zenodo.org/records/24637875) (Version DOI: `10.5281/zenodo.24637875`)
+- **Concept DOI (All versions):** `https://doi.org/10.5281/zenodo.24637874`
