@@ -1,0 +1,32 @@
+{
+  "toolchain": "4.33.1",
+  "generated_utc": "2026-11-28T14:38:46.380449+00:00",
+  "modules": [
+    {
+      "module": "W3EffectiveCore",
+      "targets": 20,
+      "all_five_passed": true,
+      "source_sha256": "08bc838df0aa5036e229300d0a81bb9df0a6a07885df8ac5b111a0a2a28ed7be",
+      "export_bytes": 289107602,
+      "export_sha256": "6583325c43a55fe22a9f8b335bd40de10d3c318cca99047f303fa08cc4148478"
+    },
+    {
+      "module": "W3PadicFrobenius",
+      "targets": 19,
+      "all_five_passed": true,
+      "source_sha256": "edaacaf59df6ff55a2630d8cae793ec2ea1d53752bee0ff543abb6910a5d6dbd",
+      "export_bytes": 86463291,
+      "export_sha256": "90a4f647f290ac2c9878e2b7ac0ee292f971e57fd022675aab0f76f902b6cb6f"
+    },
+    {
+      "module": "W3EffectiveTransfer",
+      "targets": 12,
+      "all_five_passed": true,
+      "source_sha256": "2890f60cf7536d06cb6c68ce2da062c7b101fcba32af3c285c9f07b0f41af5dd",
+      "export_bytes": 276806017,
+      "export_sha256": "6221b1b5300028a49bd3ef2c38b8834d28995cc8a3c0991b20d52c332aa1eb23"
+    }
+  ],
+  "total_targets": 51,
+  "all_passed": true
+}

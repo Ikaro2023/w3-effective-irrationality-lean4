@@ -1,0 +1,194 @@
+{
+  "module": "W3PadicFrobenius",
+  "toolchain": "4.33.1",
+  "source_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\w3_effective_lean4_20261128\\lean\\W3PadicFrobenius.lean",
+  "source_sha256": "edaacaf59df6ff55a2630d8cae793ec2ea1d53752bee0ff543abb6910a5d6dbd",
+  "exported_targets": [
+    "W3PadicFrobenius.u_series_recurrence",
+    "W3PadicFrobenius.a_gf_eq_A_seq",
+    "W3PadicFrobenius.b_conv_eq_B_seq",
+    "W3PadicFrobenius.legendre_factorial_le",
+    "W3PadicFrobenius.qChoose_pInt_and_mod",
+    "W3PadicFrobenius.a_gf_pInt_gt_three",
+    "W3PadicFrobenius.c_gf_pInt_gt_three",
+    "W3PadicFrobenius.u_series_eq_two_adic_sum",
+    "W3PadicFrobenius.a_gf_two_int",
+    "W3PadicFrobenius.c_gf_two_int",
+    "W3PadicFrobenius.A_seq_cleared_by_pow_three",
+    "W3PadicFrobenius.A_seq_den_dvd_pow_three",
+    "W3PadicFrobenius.c_gf_cleared_by_pow_three",
+    "W3PadicFrobenius.u_series_qModP_eq_zero_of_mod_gt",
+    "W3PadicFrobenius.c_gf_qModP_eq_zero_of_mod6_eq5",
+    "W3PadicFrobenius.a_gf_qModP_eq_zero_of_mod6_eq1",
+    "W3PadicFrobenius.B_seq_large_prime_screen",
+    "W3PadicFrobenius.w3DenBound_pos",
+    "W3PadicFrobenius.w3DenBound_clears_A_and_B"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "utc_start": "2026-11-28T14:35:59.378575+00:00",
+  "static_audit": {
+    "source_lines": 1782,
+    "source_bytes": 92126,
+    "source_sha256": "edaacaf59df6ff55a2630d8cae793ec2ea1d53752bee0ff543abb6910a5d6dbd",
+    "forbidden_hits": {},
+    "clean": true
+  },
+  "lean": {
+    "exit": 0,
+    "sec": 21.794,
+    "warning_or_error_lines": [],
+    "axiom_audit": {
+      "axioms_by_decl": {
+        "W3PadicFrobenius.u_series_recurrence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.a_gf_eq_A_seq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.b_conv_eq_B_seq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.legendre_factorial_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.qChoose_pInt_and_mod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.a_gf_pInt_gt_three": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.c_gf_pInt_gt_three": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.u_series_eq_two_adic_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.a_gf_two_int": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.c_gf_two_int": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.A_seq_cleared_by_pow_three": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.A_seq_den_dvd_pow_three": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.c_gf_cleared_by_pow_three": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.u_series_qModP_eq_zero_of_mod_gt": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.c_gf_qModP_eq_zero_of_mod6_eq5": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.a_gf_qModP_eq_zero_of_mod6_eq1": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.B_seq_large_prime_screen": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.w3DenBound_pos": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3PadicFrobenius.w3DenBound_clears_A_and_B": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "parsed_count": 19,
+      "expected_count": 19,
+      "missing_targets": [],
+      "extra_targets": [],
+      "wrapped_decls": [],
+      "duplicate_decls": [],
+      "all_targets_accounted": true,
+      "unpermitted_axioms": [],
+      "permitted_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "clean": true
+    },
+    "olean_sha256": "6b4bd84fd4fc45a1e6522dd0a8f373282588af404bc0976ef20748404058fdb0",
+    "olean_bytes": 5155112,
+    "stderr": ""
+  },
+  "leanchecker": {
+    "exit": 0,
+    "sec": 24.102,
+    "stdout": "",
+    "stderr": ""
+  },
+  "export": {
+    "exit": 0,
+    "sec": 6.819,
+    "bytes": 86463291,
+    "sha256": "90a4f647f290ac2c9878e2b7ac0ee292f971e57fd022675aab0f76f902b6cb6f",
+    "stderr": ""
+  },
+  "con_leche_verified": {
+    "exit": 0,
+    "sec": 2.452,
+    "stdout": "con-leche: accepted 17817 declarations (--verified)\n",
+    "stderr": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "con_ron_verified": {
+    "exit": 0,
+    "sec": 3.787,
+    "stdout": "con-ron: accepted 17817 declarations (--verified)\n",
+    "stderr": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "nanoda_bin": {
+    "exit": 0,
+    "sec": 4.774,
+    "stdout": "Checked 18934 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+    "stderr": ""
+  },
+  "all_five_passed": true,
+  "utc_end": "2026-11-28T14:37:03.271881+00:00"
+}

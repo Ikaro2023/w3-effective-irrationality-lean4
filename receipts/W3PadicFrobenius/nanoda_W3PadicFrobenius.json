@@ -1,0 +1,13 @@
+{
+  "export_file_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\w3_effective_lean4_20261128\\receipts\\W3PadicFrobenius\\W3PadicFrobenius.export",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_to_stdout": false
+}

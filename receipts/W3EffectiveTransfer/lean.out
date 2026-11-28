@@ -1,0 +1,20 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'W3EffectiveTransfer.exists_nonzero_form_of_casorati' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3EffectiveTransfer.effective_irrationality_transfer_from_N0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'W3EffectiveTransfer.effective_irrationality_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3EffectiveTransfer.artanhSum_le_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3EffectiveTransfer.log_le_artanhSum_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3EffectiveTransfer.log_two_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3EffectiveTransfer.lambda_w3_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3EffectiveTransfer.w3_exponent_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3EffectiveTransfer.w3_effective_measure_of_analytic_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3EffectiveTransfer.zeta3_series_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3EffectiveTransfer.apery_zeta3_constants_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3EffectiveTransfer.apery_zeta3_all_q_effective_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

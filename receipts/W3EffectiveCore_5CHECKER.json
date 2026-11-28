@@ -1,0 +1,200 @@
+{
+  "module": "W3EffectiveCore",
+  "toolchain": "4.33.1",
+  "source_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\w3_effective_lean4_20261128\\lean\\W3EffectiveCore.lean",
+  "source_sha256": "08bc838df0aa5036e229300d0a81bb9df0a6a07885df8ac5b111a0a2a28ed7be",
+  "exported_targets": [
+    "W3EffectiveCore.w3Rec_recurrence",
+    "W3EffectiveCore.A_seq_recurrence",
+    "W3EffectiveCore.B_seq_recurrence",
+    "W3EffectiveCore.w3Rec_unique",
+    "W3EffectiveCore.casorati_closed_form",
+    "W3EffectiveCore.casorati_neg",
+    "W3EffectiveCore.casorati_ne_zero",
+    "W3EffectiveCore.base_antideriv_poly_identity",
+    "W3EffectiveCore.telescoper_poly_identity",
+    "W3EffectiveCore.w3_kernel_nonneg",
+    "W3EffectiveCore.w3_kernel_le_max",
+    "W3EffectiveCore.w3_kernel_max_attained",
+    "W3EffectiveCore.w3BaseAntideriv_hasDerivAt",
+    "W3EffectiveCore.w3Antideriv_hasDerivAt",
+    "W3EffectiveCore.w3Integral_zero_sub_one",
+    "W3EffectiveCore.w3Integral_recurrence",
+    "W3EffectiveCore.w3Integral_eq_linear_form",
+    "W3EffectiveCore.w3Integral_zero_eq_beta",
+    "W3EffectiveCore.w3Integral_pos",
+    "W3EffectiveCore.w3Integral_le_exp_decay"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "utc_start": "2026-11-28T14:34:26.441567+00:00",
+  "static_audit": {
+    "source_lines": 749,
+    "source_bytes": 38514,
+    "source_sha256": "08bc838df0aa5036e229300d0a81bb9df0a6a07885df8ac5b111a0a2a28ed7be",
+    "forbidden_hits": {},
+    "clean": true
+  },
+  "lean": {
+    "exit": 0,
+    "sec": 16.203,
+    "warning_or_error_lines": [],
+    "axiom_audit": {
+      "axioms_by_decl": {
+        "W3EffectiveCore.w3Rec_recurrence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.A_seq_recurrence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.B_seq_recurrence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.w3Rec_unique": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.casorati_closed_form": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.casorati_neg": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.casorati_ne_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.base_antideriv_poly_identity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.telescoper_poly_identity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.w3_kernel_nonneg": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.w3_kernel_le_max": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.w3_kernel_max_attained": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.w3BaseAntideriv_hasDerivAt": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.w3Antideriv_hasDerivAt": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.w3Integral_zero_sub_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.w3Integral_recurrence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.w3Integral_eq_linear_form": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.w3Integral_zero_eq_beta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.w3Integral_pos": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "W3EffectiveCore.w3Integral_le_exp_decay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "parsed_count": 20,
+      "expected_count": 20,
+      "missing_targets": [],
+      "extra_targets": [],
+      "wrapped_decls": [],
+      "duplicate_decls": [],
+      "all_targets_accounted": true,
+      "unpermitted_axioms": [],
+      "permitted_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "clean": true
+    },
+    "olean_sha256": "afa0f24f7bb8f4aa6af0c65b8b7bdc94d2a4f5dabd49f05c04ccfa89ee574c5a",
+    "olean_bytes": 2989800,
+    "stderr": ""
+  },
+  "leanchecker": {
+    "exit": 0,
+    "sec": 19.098,
+    "stdout": "",
+    "stderr": ""
+  },
+  "export": {
+    "exit": 0,
+    "sec": 15.693,
+    "bytes": 289107602,
+    "sha256": "6583325c43a55fe22a9f8b335bd40de10d3c318cca99047f303fa08cc4148478",
+    "stderr": ""
+  },
+  "con_leche_verified": {
+    "exit": 0,
+    "sec": 7.134,
+    "stdout": "con-leche: accepted 44264 declarations (--verified)\n",
+    "stderr": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "con_ron_verified": {
+    "exit": 0,
+    "sec": 13.504,
+    "stdout": "con-ron: accepted 44264 declarations (--verified)\n",
+    "stderr": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "nanoda_bin": {
+    "exit": 0,
+    "sec": 20.504,
+    "stdout": "Checked 46150 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+    "stderr": ""
+  },
+  "all_five_passed": true,
+  "utc_end": "2026-11-28T14:35:59.352390+00:00"
+}

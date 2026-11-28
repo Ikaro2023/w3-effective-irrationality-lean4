@@ -1,0 +1,25 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'W3PadicFrobenius.u_series_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.a_gf_eq_A_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.b_conv_eq_B_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.legendre_factorial_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.qChoose_pInt_and_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.a_gf_pInt_gt_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.c_gf_pInt_gt_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.u_series_eq_two_adic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.a_gf_two_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.c_gf_two_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.A_seq_cleared_by_pow_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.A_seq_den_dvd_pow_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.c_gf_cleared_by_pow_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.u_series_qModP_eq_zero_of_mod_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.c_gf_qModP_eq_zero_of_mod6_eq5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.a_gf_qModP_eq_zero_of_mod6_eq1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.B_seq_large_prime_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.w3DenBound_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W3PadicFrobenius.w3DenBound_clears_A_and_B' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+{
+  "title": "An Effective Irrationality Measure for W_3 = 2^{-4/3} B(1/3, 1/3) Formally Verified in Lean 4",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "publication_date": "2026-11-28",
+  "description": "Purely AI-generated research directed and supervised by Robert Kadlec (Masaryk University, Brno, Czech Republic; ORCID 0009-0003-9245-8130), who assumes full scholarly responsibility for all reported results. We establish the effective irrationality measure mu_eff(W_3) <= 4.9225204 for the equianharmonic CM period quotient W_3 = 2^{-4/3} B(1/3, 1/3) via an explicit unsigned Jacobi-Rodrigues integral representation, exact all-n telescoper/Casorati identity, 3-adic denominator clearing 3^{floor(3n/4)} A_n in Z, and a full mod-p Frobenius screening sieve for primes p = 1 (mod 6), alongside an explicit all-q >= 1 Apery corollary for zeta(3). All 51 theorems across three Lean 4.33.1 modules (W3EffectiveCore.lean, W3PadicFrobenius.lean, W3EffectiveTransfer.lean) pass five-checker verification (lean, leanchecker, con-leche --verified, con-ron --verified, nanoda_bin) with zero sorry, zero native_decide, zero warnings, and standard axioms only. Dual license: CC BY 4.0 (manuscript) and Apache-2.0 (Lean 4 sources and scripts).",
+  "creators": [
+    {
+      "name": "Kadlec, Robert",
+      "affiliation": "Masaryk University, Brno, Czech Republic",
+      "orcid": "0009-0003-9245-8130"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "irrationality measure",
+    "effective Diophantine approximation",
+    "Euler Beta values",
+    "CM periods",
+    "Jacobi-Rodrigues",
+    "Frobenius sieve",
+    "Lean 4",
+    "formal verification",
+    "pure AI-generated research"
+  ]
+}
