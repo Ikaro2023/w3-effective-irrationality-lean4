@@ -1,7 +1,7 @@
 {
   "module": "W3EffectiveCore",
   "toolchain": "4.33.1",
-  "source_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\w3_effective_lean4_20261128\\lean\\W3EffectiveCore.lean",
+  "source_path": "lean/W3EffectiveCore.lean",
   "source_sha256": "08bc838df0aa5036e229300d0a81bb9df0a6a07885df8ac5b111a0a2a28ed7be",
   "exported_targets": [
     "W3EffectiveCore.w3Rec_recurrence",

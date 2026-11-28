@@ -1,7 +1,7 @@
 {
   "module": "W3EffectiveTransfer",
   "toolchain": "4.33.1",
-  "source_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\w3_effective_lean4_20261128\\lean\\W3EffectiveTransfer.lean",
+  "source_path": "lean/W3EffectiveTransfer.lean",
   "source_sha256": "2890f60cf7536d06cb6c68ce2da062c7b101fcba32af3c285c9f07b0f41af5dd",
   "exported_targets": [
     "W3EffectiveTransfer.exists_nonzero_form_of_casorati",

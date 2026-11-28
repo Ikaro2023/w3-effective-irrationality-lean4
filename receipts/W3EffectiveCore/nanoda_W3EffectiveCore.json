@@ -1,5 +1,5 @@
 {
-  "export_file_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\w3_effective_lean4_20261128\\receipts\\W3EffectiveCore\\W3EffectiveCore.export",
+  "export_file_path": "lean/W3EffectiveCore.export",
   "permitted_axioms": [
     "propext",
     "Classical.choice",

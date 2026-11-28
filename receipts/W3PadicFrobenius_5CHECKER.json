@@ -1,7 +1,7 @@
 {
   "module": "W3PadicFrobenius",
   "toolchain": "4.33.1",
-  "source_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\w3_effective_lean4_20261128\\lean\\W3PadicFrobenius.lean",
+  "source_path": "lean/W3PadicFrobenius.lean",
   "source_sha256": "edaacaf59df6ff55a2630d8cae793ec2ea1d53752bee0ff543abb6910a5d6dbd",
   "exported_targets": [
     "W3PadicFrobenius.u_series_recurrence",
